@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "841083817741",
+    "project_id": "epicsm-app",
+    "storage_bucket": "epicsm-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841083817741:android:3cd5608f4695daa7afea44",
+        "android_client_info": {
+          "package_name": "ma.goviral.epicsm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841083817741-jmb8g4anrdt33o1ir6l7r0j0k2kih6hq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ma.goviral.epicsm",
+            "certificate_hash": "380f3b1e7f1196349b4e3cc342a3597d010ba970"
+          }
+        },
+        {
+          "client_id": "841083817741-if7fvrgg27o6gfqbonpjlpbl9g6ignlk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC55F4DqbrNd0sQ748p_yl3ePVKcMN-2a0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841083817741-if7fvrgg27o6gfqbonpjlpbl9g6ignlk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

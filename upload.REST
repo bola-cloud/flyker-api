@@ -1,0 +1,21 @@
+### Upload APK File
+POST https://api.epicsm.goviral.ma/api/upload-apk
+Content-Type: multipart/form-data; boundary=MyBoundary
+
+--MyBoundary
+Content-Disposition: form-data; name="apk"; filename="app.apk"
+Content-Type: application/vnd.android.package-archive
+
+< /Users/abdellatif/development/workspace/epicsm/build/app/outputs/flutter-apk/new-version-test.apk
+--MyBoundary
+Content-Disposition: form-data; name="version"
+
+v1.0.2
+--MyBoundary
+Content-Disposition: form-data; name="releaseNotes"
+
+Bug fixes and performance improvements
+--MyBoundary--
+
+### Check for Updates
+GET https://api.epicsm.goviral.ma/api/check-update
